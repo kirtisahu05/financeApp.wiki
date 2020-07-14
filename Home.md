@@ -8,7 +8,6 @@ this repo will only have client code. the server code repo is private.
 
 Technology stack:
 - vue
-- ES
 - vuetify
 - vuex,
-etc
+- ES, etc
